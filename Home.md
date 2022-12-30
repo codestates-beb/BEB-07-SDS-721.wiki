@@ -6,7 +6,7 @@
 
 <h1> 🦮 Guide </h1>
     <ul>
-        <li> <a href="hhttps://www.figma.com/file/BNZFSvPNOBc67cryEP4mAp/User-Flow-Map?node-id=0%3A1&t=jkixjzBrRJbVjRdV-1">User Flow Map</a></li>
+        <li> <a href="https://www.figma.com/file/BNZFSvPNOBc67cryEP4mAp/User-Flow-Map?node-id=0%3A1&t=jkixjzBrRJbVjRdV-1">User Flow Map</a></li>
         <li> <a href="https://sds-721.gitbook.io/sds-721-api-doc/">API Doc</a></li>
         <li> <a href="https://pgtest.notion.site/Contract-Doc-fb2a179040a046c8b375b39d20da9044">Smart Contract Doc</a></li>
         <li> <a href="https://github.com/codestates-beb/BEB-07-SDS-721">Github Repo</a></li>
